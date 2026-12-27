@@ -1,0 +1,14 @@
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
+name = "j1k-royal-unified"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "j1k-ai-bridge" # SHARED: free-tier 10-D1 cap (7406); tables prefixed royal_unified_
+database_id = "58d33597-3961-4ebb-9952-b5b03ff490b4"
+
+[[routes]]
+pattern = "royal-unified.java1kind.xyz/*"
+zone_name = "java1kind.xyz"
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.

@@ -1,0 +1,15 @@
+{
+  "slug": "royal-unified",
+  "host": "royal-unified.java1kind.xyz",
+  "url": "https://royal-unified.java1kind.xyz/",
+  "worker": "j1k-royal-unified",
+  "d1_name": "j1k-ai-bridge (shared, royal_unified_ prefix)",
+  "d1_id": "58d33597-3961-4ebb-9952-b5b03ff490b4",
+  "shared_d1": true,
+  "table_prefix": "royal_unified_",
+  "dedicated_d1_error": "7406 System limit reached: databases per account (10)",
+  "route_id": "e462f7e63c8c4dee862775a37397768e",
+  "pattern": "royal-unified.java1kind.xyz/*",
+  "dns_id": "21f1f063835b52af738389abb80ee8ef",
+  "dns_type": "AAAA"
+}
